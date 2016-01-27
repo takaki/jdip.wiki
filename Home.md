@@ -13,9 +13,10 @@
 
 ## middle term
 * Remove null object - replace by Optional<T>, empty Collection.
-* Simplify complex optimizations
 * Remove inconsistence model class
 * Remove setter and getter
+* Remove clone; replace by copy constructor
+* Simplify complex optimizations
 
 ## long term
 * Immutable class
