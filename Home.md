@@ -1,1 +1,21 @@
-Welcome to the jdip wiki!
+* Build system: Gradle
+* Unit test: Spock
+* GUI: JavaFX
+* JSON: replace XML
+
+# refactoring
+## short term- inner refactoring
+* Change from array to ArrayList<T>
+* remove delayed singleton initialize
+* Enum - remove readREsolve
+* Stream API
+
+## middle term
+* Remove null object - replace by Optional<T>, empty Collection.
+* Simplify complex optimizations
+* Remove inconsistence model class
+* Remove setter and getter
+
+## long term
+* Immutable class
+* Spock base judge test (TestSuite fails)
