@@ -5,6 +5,7 @@
 
 # refactoring
 ## short term- inner refactoring
+* Generic
 * Change from array to ArrayList<T>
 * remove delayed singleton initialize
 * Enum - remove readREsolve
