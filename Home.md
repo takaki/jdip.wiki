@@ -18,6 +18,8 @@
 * Remove clone; replace by copy constructor
 * Simplify complex optimizations
 
+* XML DOM library (Joox or JSoup?)
+
 ## long term
 * Immutable class
 * Spock base judge test (TestSuite fails)
