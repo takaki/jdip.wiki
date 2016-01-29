@@ -18,7 +18,7 @@
 * Remove clone; replace by copy constructor
 * Simplify complex optimizations
 
-* XML DOM library (Joox or JSoup?)
+* XML parsing: W3C DOM to (XPath, Joox or JSoup?)
 
 ## long term
 * Immutable class
