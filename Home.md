@@ -21,6 +21,7 @@
 * XML parsing: W3C DOM to (XPath, Joox or JSoup?)
 * JAXB: XML to object mapping
 * Replace Logger by standards logger (log4j)
+* float to VersionNUmber class
 
 ## long term
 * Immutable class
