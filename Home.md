@@ -30,4 +30,5 @@
 # Current branch policy
 * master - add unit test, gradle related changes.
 * internal-rafactoring - don't change API; merge from master
+* ag-refactoring - change API
  
