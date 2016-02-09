@@ -28,7 +28,7 @@
 * Spock base judge test (TestSuite fails)
 
 # Current branch policy
-* master - add unit test, gradle related changes.
-* internal-rafactoring - don't change API; merge from master
-* ag-refactoring - change API
+* master - developing, includes change API
+* test-only - add unit test, gradle related changes.
+* internal-rafactoring - don't change API; same test code with test-only
  
